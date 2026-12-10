@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩打压中国显示行业_国产面板产业链突围观察_显示产业深度观察</title>
+<meta name="description" content="聚焦日韩打压中国显示行业的产业动态，梳理国产面板、OLED、液晶与上游材料设备的突围路径，呈现显示产业链的深度观察与趋势解读。">
+<meta name="keywords" content="日韩打压中国显示行业,国产面板,OLED,液晶面板,显示产业链">
+<meta name="author" content="显示产业深度观察">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="日韩打压中国显示行业_国产面板产业链突围观察">
+<meta property="og:description" content="聚焦日韩打压中国显示行业的产业动态，梳理国产面板与上游材料设备的突围路径。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12202e;
+  --ink-soft:#33475c;
+  --muted:#5d7288;
+  --line:#dbe4ee;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --brand:#0f5f8a;
+  --brand-deep:#0a3f5e;
+  --accent:#e07b2a;
+  --accent-soft:#fdf0e2;
+  --teal:#0f8a7a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,63,94,.10);
+  --shadow-sm:0 4px 14px rgba(15,63,94,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;z-index:99;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.06rem;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;line-height:1.2;
+  max-width:56vw;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:4px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.9rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#e5eef6;color:var(--brand-deep)}
+.burger{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;align-items:center;justify-content:center;
+  cursor:pointer;color:var(--brand-deep);font-size:1.2rem;
+}
+.burger:hover{background:#eef4fa}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf3fa;overflow:hidden;
+  background:linear-gradient(120deg,#0a3f5e 0%,#0f5f8a 55%,#0f8a7a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(224,123,42,.32), transparent 42%),
+    radial-gradient(circle at 12% 88%, rgba(255,255,255,.14), transparent 40%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem)}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;max-width:22ch}
+.hero p.lead{max-width:60ch;font-size:clamp(1rem,1.6vw,1.12rem);color:#cfe2ee;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.72rem 1.3rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,123,42,.32)}
+.btn-primary:hover{background:#c96a1e;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:1rem;margin-top:2.2rem;
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:1.45rem;color:#fff;letter-spacing:.5px}
+.stat span{font-size:.82rem;color:#c6dcea}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+/* article cards */
+.post{overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe9f2}
+.post .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.post:hover .thumb img{transform:scale(1.05)}
+.post .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#b25a13;margin-bottom:.6rem;
+}
+.tag.blue{background:#e3f0f8;color:var(--brand-deep)}
+.tag.teal{background:#e0f4f0;color:#0b6b5f}
+.post h3{margin-bottom:.4rem}
+.post p{color:var(--muted);font-size:.93rem;margin-bottom:1rem}
+.meta{
+  display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--muted);
+  margin-top:auto;flex-wrap:wrap;
+}
+.meta .spacer{margin-left:auto}
+
+/* action buttons */
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f2f6fa;border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .75rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;font-family:inherit;
+}
+.icon-btn:hover{background:#e5eef6;color:var(--brand-deep)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.active.fav{background:var(--accent);border-color:var(--accent)}
+.icon-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.icon-btn.active svg{fill:currentColor}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;
+  gap:.4rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.88rem;width:180px;
+  color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#9aadbe}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.no-result.show{display:block}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.5rem}
+.timeline::before{
+  content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand),var(--teal));
+}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.42rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.tl-item h3{margin:.15rem 0 .3rem;font-size:1.08rem}
+.tl-item p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* analysis split */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.78rem;color:var(--muted);padding:.55rem .8rem;background:#fff;border-top:1px solid var(--line)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{
+  position:relative;padding-left:1.8rem;margin-bottom:.85rem;color:var(--ink-soft);
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;
+  display:grid;place-items:center;border-radius:50%;font-size:.72rem;
+  background:#e0f4f0;color:var(--teal);font-weight:900;
+}
+
+/* table-like compare */
+.compare{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.compare .col{padding:1.3rem;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+.compare .col.highlight{background:linear-gradient(160deg,#eef7fc,#e6f6f2);border-color:#bcd9e8}
+.compare h3{color:var(--brand-deep);margin-bottom:.5rem}
+.compare ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.9rem}
+.compare li{margin-bottom:.45rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;
+  gap:1rem;cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{color:var(--muted);font-size:.93rem;padding-bottom:1rem;margin:0}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-deep),var(--brand) 60%,var(--teal));
+  color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#d3e6f1;margin:0}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 160px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:none;
+  font-size:.92rem;font-family:inherit;outline:none;color:var(--ink);
+}
+.cta-form input:focus{box-shadow:0 0 0 3px rgba(224,123,42,.55)}
+.cta-form button{flex:0 0 auto}
+.cta-msg{width:100%;font-size:.82rem;color:#ffe1c6;min-height:1.2em}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#12202e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{background:#0c1b28;color:#a9bccb;padding:2.8rem 0 1.6rem;margin-top:1rem}
+footer.site .cols{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site a{color:#a9bccb;font-size:.9rem;display:block;margin-bottom:.45rem}
+footer.site a:hover{color:var(--accent)}
+footer.site p{font-size:.88rem;max-width:34ch}
+.copy{border-top:1px solid #1d3143;margin-top:2rem;padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top */
+#topBtn{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s;box-shadow:0 8px 22px rgba(12,27,40,.35);
+  z-index:120;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .burger{display:flex}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;
+    padding:.6rem .8rem 1rem;box-shadow:0 12px 24px rgba(15,63,94,.12);
+    margin-left:0;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:1fr}
+  .logo{max-width:70vw;font-size:.98rem}
+}
+@media (max-width:420px){
+  .grid-4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>日韩打压中国显示行业</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#pulse">产业脉动</a>
+      <a href="#trace">事件溯源</a>
+      <a href="#chain">链条解析</a>
+      <a href="#cases">企业样本</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入观察</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <span class="kicker">Display Industry Watch · 2026</span>
+      <h1>日韩打压中国显示行业：一场关于面板话语权的长期博弈</h1>
+      <p class="lead">从专利诉讼、材料出口限制到标准话语权争夺，日韩打压中国显示行业的手段不断更新。本文以产业链视角梳理事件脉络，观察国产面板、OLED与上游材料设备的应对与突破。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#pulse">阅读产业脉动 →</a>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+      </div>
+      <div class="hero-stats" aria-label="关键数据概览">
+        <div class="stat"><b>6</b><span>大事件节点梳理</span></div>
+        <div class="stat"><b>4</b><span>条产业链突围路径</span></div>
+        <div class="stat"><b>3</b><span>类材料设备观察</span></div>
+        <div class="stat"><b>12</b><span>条常见问答解读</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 产业脉动 -->
+  <section id="pulse">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Industry Pulse</span>
+        <h2>产业脉动：日韩打压中国显示行业的现状切片</h2>
+        <p>面板不是单一产品，而是设备、材料、工艺、标准与客户认证共同构成的系统工程。围绕日韩打压中国显示行业的讨论，正从单一的价格竞争，转向更隐蔽的规则与供应链竞争。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="policy" type="button">规则与标准</button>
+        <button class="chip" data-filter="material" type="button">材料与设备</button>
+        <button class="chip" data-filter="market" type="button">市场与客户</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索内容</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或标签…" autocomplete="off">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="postGrid">
+        <article class="card post" data-cat="policy" data-keywords="专利 诉讼 标准 规则">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=760&q=70" alt="芯片与电路板特写，象征显示行业专利与标准竞争" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">规则与标准</span>
+            <h3>专利诉讼密集化：从终端产品到面板工艺</h3>
+            <p>日韩企业围绕OLED发光材料、驱动电路与封装结构持续发起专利主张，诉讼标的从终端整机转向面板制造环节。对国产面板厂而言，专利储备与交叉授权能力正在成为新的竞争门槛。</p>
+            <div class="meta"><span>2026-11-18</span><span class="spacer"></span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1 1-2 7h7a2 2 0 0 1 2 2l-2 8a2 2 0 0 1-2 2z"/></svg><span class="cnt">128</span></button>
+                <button class="icon-btn fav" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.4 1 6.2L12 17.8 6.5 20.5l1-6.2L3 9.9 9 9z"/></svg>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="material" data-keywords="材料 出口 限制 设备">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=760&q=70" alt="精密制造车间设备，对应显示行业上游材料与设备环节" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag teal">材料与设备</span>
+            <h3>关键材料出口环节收紧，国产替代提速</h3>
+            <p>有机发光材料、高纯靶材与部分光刻胶长期依赖进口。围绕日韩打压中国显示行业的讨论中，材料端的稳定性最受关注，本土供应商的验证周期与良率爬坡因此被显著加速。</p>
+            <div class="meta"><span>2026-11-09</span><span class="spacer"></span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1 1-2 7h7a2 2 0 0 1 2 2l-2 8a2 2 0 0 1-2 2z"/></svg><span class="cnt">96</span></button>
+                <button class="icon-btn fav" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.4 1 6.2L12 17.8 6.5 20.5l1-6.2L3 9.9 9 9z"/></svg>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="market" data-keywords="客户 认证 供应链 订单">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=760&q=70" alt="商务团队讨论显示面板客户认证与订单策略" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag blue">市场与客户</span>
+            <h3>客户认证壁垒抬升，面板厂转向多元场景</h3>
+            <p>头部终端品牌在供应商选择上更强调技术来源与合规审查。国产面板企业一方面加密与本土整机厂的协同，另一方面在车载、工控、商显等长周期场景中建立新订单池。</p>
+            <div class="meta"><span>2026-10-27</span><span class="spacer"></span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1 1-2 7h7a2 2 0 0 1 2 2l-2 8a2 2 0 0 1-2 2z"/></svg><span class="cnt">143</span></button>
+                <button class="icon-btn fav" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.4 1 6.2L12 17.8 6.5 20.5l1-6.2L3 9.9 9 9z"/></svg>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="policy" data-keywords="标准 联盟 话语权 规则">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=760&q=70" alt="网络与数据可视化画面，象征显示行业标准联盟与话语权竞争" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag">规则与标准</span>
+            <h3>标准联盟扩容，技术话语权成新战场</h3>
+            <p>显示行业的标准制定长期由少数日韩机构主导。随着中国厂商在柔性折叠、Mini LED背光与高刷新率方案上积累专利，加入并主导标准工作组成为突破日韩打压中国显示行业的重要抓手。</p>
+            <div class="meta"><span>2026-10-12</span><span class="spacer"></span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1 1-2 7h7a2 2 0 0 1 2 2l-2 8a2 2 0 0 1-2 2z"/></svg><span class="cnt">87</span></button>
+                <button class="icon-btn fav" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.4 1 6.2L12 17.8 6.5 20.5l1-6.2L3 9.9 9 9z"/></svg>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="material" data-keywords="发光材料 OLED 蒸镀 设备">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=760&q=70" alt="精密光学与电子元件，对应OLED发光材料与蒸镀设备" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag teal">材料与设备</span>
+            <h3>OLED发光材料国产化：从中间体走向终端</h3>
+            <p>过去国产材料多集中在中间体与粗单体环节，终端升华材料由日韩厂商主导。如今多家本土企业进入面板厂验证序列，为日韩打压中国显示行业背景下的供应链稳定提供了缓冲。</p>
+            <div class="meta"><span>2026-09-30</span><span class="spacer"></span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1 1-2 7h7a2 2 0 0 1 2 2l-2 8a2 2 0 0 1-2 2z"/></svg><span class="cnt">112</span></button>
+                <button class="icon-btn fav" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.4 1 6.2L12 17.8 6.5 20.5l1-6.2L3 9.9 9 9z"/></svg>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="market" data-keywords="车载 商显 订单 场景">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=760&q=70" alt="汽车内饰与中控显示，对应车载显示新场景" loading="lazy" width="760" height="475"></div>
+          <div class="body">
+            <span class="tag blue">市场与客户</span>
+            <h3>车载与商显：避开正面挤压的增量空间</h3>
+            <p>在消费电子面板竞争趋于白热化的同时，车载中控、电子后视镜与商用拼接屏需求上行。国产面板厂以更快的定制响应与本地服务能力，逐步切入传统由日韩供应的高附加值场景。</p>
+            <div class="meta"><span>2026-09-16</span><span class="spacer"></span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1 1-2 7h7a2 2 0 0 1 2 2l-2 8a2 2 0 0 1-2 2z"/></svg><span class="cnt">75</span></button>
+                <button class="icon-btn fav" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l3 6 6 .9-4.5 4.4 1 6.2L12 17.8 6.5 20.5l1-6.2L3 9.9 9 9z"/></svg>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有匹配的内容，换个关键词试试看。</p>
+
+      <div class="actions" style="justify-content:center;margin-top:1.6rem">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="moreBtn" type="button" style="color:var(--brand-deep);border-color:var(--line);background:#fff">查看更多产业资讯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 事件溯源 -->
+  <section id="trace" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Trace Back</span>
+        <h2>事件溯源：日韩打压中国显示行业的时间线</h2>
+        <p>把零散新闻放回时间轴上，才更容易看清日韩打压中国显示行业的演进逻辑——从价格战、专利战，到材料与设备端的规则战。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11">2026年11月</time>
+          <h3>专利主张向工艺端延伸</h3>
+          <p>日韩企业围绕OLED发光材料配方与封装结构提出新的专利主张，诉讼与许可谈判同步推进，国产面板厂加快自有专利池建设与交叉授权谈判。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-09">2026年9月</time>
+          <h3>材料出口审查趋严</h3>
+          <p>部分高纯有机材料与设备的出口审查流程延长，面板厂启动双源采购策略，本土材料供应商获得更多验证窗口，日韩打压中国显示行业的手段更趋上游化。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-06">2026年6月</time>
+          <h3>标准工作组席位争夺</h3>
+          <p>国际显示标准工作组围绕柔性折叠与高刷新率方案展开讨论，中国厂商提交多项技术提案，试图在标准层面降低对日韩技术路线的依赖。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-03">2026年3月</time>
+          <h3>客户认证与合规审查加码</h3>
+          <p>头部终端品牌强化供应商技术来源审查，国产面板与模组厂需要提供更完整的材料溯源与合规文件，认证周期被拉长，供应链协同成本上升。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2025-12">2025年12月</time>
+          <h3>产能与价格策略再平衡</h3>
+          <p>日韩厂商收缩部分液晶产线并调整产品结构，转向高端OLED与车载显示。国产面板厂以规模与成本优势填补空缺，行业格局在博弈中重新排序。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 链条解析 -->
+  <section id="chain">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Chain Analysis</span>
+        <h2>链条解析：被打压的到底是什么</h2>
+        <p>理解日韩打压中国显示行业，需要把面板拆解为材料、设备、工艺、标准与客户五个层面，逐层观察压力传导与应对空间。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>压力不是均匀分布的</h3>
+          <p>在液晶面板环节，国产厂商已具备较强的规模与成本优势，正面挤压的效果有限；真正的压力集中在OLED发光材料、精密蒸镀设备、驱动IC与部分高端光学膜材。日韩打压中国显示行业的着力点，往往选在这些验证周期长、替代难度高的环节。</p>
+          <p>这也解释了为何产业链上下游的协同突然变得重要：材料企业需要面板厂的真实产线数据，设备企业需要工艺窗口反馈，面板厂则需要稳定的上游供给来保障客户交付。三者形成闭环，才能把单点突破转化为系统能力。</p>
+          <ul class="checklist">
+            <li>材料端：从中间体向终端升华材料延伸，提升批次一致性。</li>
+            <li>设备端：蒸镀、曝光与检测设备的国产验证逐步铺开。</li>
+            <li>工艺端：柔性折叠与低功耗方案的良率爬坡成为关键。</li>
+            <li>标准端：以提案与专利池提升技术路线话语权。</li>
+            <li>客户端：以车载、工控、商显等长周期场景分散风险。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=860&q=70" alt="工程师在无尘车间检查精密设备，象征显示产业链上游材料与设备验证" loading="lazy" width="860" height="573">
+          <figcaption>产业链协同的核心，是把实验室指标转化为量产良率。</figcaption>
+        </figure>
+      </div>
+
+      <div class="compare" style="margin-top:2.2rem">
+        <div class="col">
+          <h3>短期压力</h3>
+          <ul>
+            <li>材料交付周期延长，库存策略被迫调整</li>
+            <li>专利许可费用与谈判成本上升</li>
+            <li>客户认证文件要求更细、更严</li>
+          </ul>
+        </div>
+        <div class="col highlight">
+          <h3>中期应对</h3>
+          <ul>
+            <li>双源采购与本土验证并行推进</li>
+            <li>专利池建设与交叉授权谈判</li>
+            <li>产品结构向高附加值场景倾斜</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>长期变量</h3>
+          <ul>
+            <li>标准话语权决定技术路线走向</li>
+            <li>材料与设备的自主化程度</li>
+            <li>全球客户对供应链多元化的偏好</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业样本 -->
+  <section id="cases" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Cases</span>
+        <h2>企业样本：四条可观察的突围路径</h2>
+        <p>面对日韩打压中国显示行业的外部环境，不同类型的企业选择了不同路径。以下为编辑部的观察样本，聚焦方法论而非单一结论。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card post" style="display:block;padding:1.5rem">
+          <span class="tag blue">路径一 · 材料自研</span>
+          <h3>从中间体到终端材料的一体化</h3>
+          <p>某材料企业以中间体合成起家，逐步建立升华提纯产线，并与面板厂共建联合实验室。其核心做法是把面板厂的实际蒸镀工况前置到研发阶段，用批次一致性换取验证机会，缓解日韩打压中国显示行业带来的材料断供风险。</p>
+        </article>
+        <article class="card post" style="display:block;padding:1.5rem">
+          <span class="tag teal">路径二 · 设备攻关</span>
+          <h3>以工艺反馈换设备迭代</h3>
+          <p>设备国产化的难点不在单机指标，而在与产线的长时间磨合。部分设备企业与面板厂签订联合调试协议，在真实产线上积累运行数据，逐步缩小与日韩设备在稳定性和稼动率上的差距。</p>
+        </article>
+        <article class="card post" style="display:block;padding:1.5rem">
+          <span class="tag">路径三 · 专利布局</span>
+          <h3>用专利池换取谈判空间</h3>
+          <p>在专利诉讼密集化的背景下，单点防御已不够。头部面板厂通过自研专利积累与跨企业专利池建设，争取在许可谈判中形成对等筹码，降低日韩打压中国显示行业在知识产权层面的冲击。</p>
+        </article>
+        <article class="card post" style="display:block;padding:1.5rem">
+          <span class="tag blue">路径四 · 场景分散</span>
+          <h3>把订单结构做成缓冲垫</h3>
+          <p>消费电子面板价格波动剧烈，而车载、工控与商显的认证周期长、黏性强。多家面板厂将产能向这些场景倾斜，用更稳定的订单结构对冲日韩打压中国显示行业带来的不确定性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答：关于日韩打压中国显示行业的十个疑问</h2>
+        <p>我们从公开讨论中整理了最常被问到的问题，尽量用产业链语言给出可核对的分析框架。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>日韩打压中国显示行业主要体现在哪些方面？</span><span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>主要体现为专利诉讼与许可谈判、关键材料与设备出口审查、标准工作组话语权争夺，以及客户认证环节的技术来源审查四个方面。它们往往交替出现，形成组合压力。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>为什么材料端最受关注？</span><span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>显示材料的验证周期长、批次一致性要求高，一旦供应节奏被打乱，面板厂很难在短期内切换供应商。因此在日韩打压中国显示行业的讨论中，材料端的稳定性常被视为最关键变量。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>国产面板在液晶环节是否仍有优势？</span><span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在液晶面板的规模与成本控制上，国产厂商具备较强优势，这也是日韩厂商调整液晶产线布局的原因之一。但优势不等于安全，上游材料与设备的自主程度仍决定长期韧性。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>OLED领域的差距正在缩小吗？</span><span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在柔性折叠、高刷新率等方向上，国产方案的成熟度提升明显；但在终端发光材料、部分精密设备与长期可靠性数据上，仍需要时间积累。差距缩小是趋势，但节奏并不均匀。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>标准话语权为何重要？</span><span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>标准决定技术路线的兼容边界。若标准长期由少数日韩机构主导，后来者在接口、测试方法与评价体系上会被动适配。参与并主导标准工作组，是降低日韩打压中国显示行业长期影响的重要方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>车载和商显能成为稳定的增量吗？</span><span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>车载与商显认证周期长、客户黏性强，价格波动相对平缓，适合作为订单结构的缓冲。但它们对可靠性和长期供货能力要求更高，需要面板厂在质量体系上持续投入。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>专利诉讼会带来哪些连锁反应？</span><span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>除直接的费用与时间成本外，诉讼还可能影响客户信心与新品导入节奏。企业通常通过专利储备、交叉授权与设计规避三条路径同时应对，避免单点被动。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>中小供应商在产业链中扮演什么角色？</span><span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>中小供应商往往承担细分材料、零部件与检测服务的供给，是产业链韧性的重要组成部分。它们的验证进度直接影响国产替代的整体节奏，也决定日韩打压中国显示行业的实际效果。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>持续追踪日韩打压中国显示行业的最新进展</h2>
+          <p>留下邮箱，获取产业链观察简报，聚焦材料、设备、标准与客户认证四个维度的变化。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="ctaEmail" class="skip">邮箱地址</label>
+          <input id="ctaEmail" type="email" placeholder="your@email.com" required>
+          <button class="btn btn-primary" type="submit">订阅简报</button>
+          <p class="cta-msg" id="ctaMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>日韩打压中国显示行业</h4>
+        <p>独立观察显示产业链的材料、设备、标准与市场变化，提供可核对的产业分析框架。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#pulse">产业脉动</a>
+        <a href="#trace">事件溯源</a>
+        <a href="#chain">链条解析</a>
+        <a href="#cases">企业样本</a>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <a href="#pulse">国产面板</a>
+        <a href="#chain">OLED材料</a>
+        <a href="#trace">显示标准</a>
+        <a href="#cases">供应链韧性</a>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#join">订阅简报</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 显示产业深度观察 · 内容为产业分析视角整理</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "日韩打压中国显示行业观察",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "聚焦日韩打压中国显示行业的产业动态，梳理国产面板、OLED与上游材料设备的突围路径。"
+    },
+    {
+      "@type": "Organization",
+      "name": "显示产业深度观察",
+      "description": "关注显示产业链材料、设备、标准与市场变化的独立观察栏目。"
+    },
+    {
+      "@type": "Article",
+      "headline": "日韩打压中国显示行业：一场关于面板话语权的长期博弈",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": { "@type": "Organization", "name": "显示产业深度观察" },
+      "about": ["日韩打压中国显示行业", "国产面板", "OLED", "显示产业链"]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(cnt.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      cnt.textContent = active ? (n + 1) : (n - 1);
+      toast(active ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.lastChild.textContent = active ? '已收藏' : '收藏';
+      toast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var posts = document.querySelectorAll('#postGrid .post');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var text = (p.textContent + ' ' + (p.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var ok = matchCat && matchKw;
+      p.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+    if(kw && visible === 0) toast('未找到匹配内容，试试其他关键词');
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '日韩打压中国显示行业的产业链观察', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      toast('可复制本页链接分享给同事');
+    }
+  });
+
+  /* 查看更多 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreLoaded = false;
+  moreBtn.addEventListener('click', function(){
+    if(moreLoaded){ toast('已展示全部观察内容'); return; }
+    moreLoaded = true;
+    moreBtn.textContent = '已加载全部';
+    toast('已为你展开全部产业内容');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('ctaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail');
+    var msg = document.getElementById('ctaMsg');
+    var val = (email.value || '').trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      msg.textContent = '请输入有效的邮箱地址';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，简报将在下期发送';
+    email.value = '';
+    toast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
